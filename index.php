@@ -78,9 +78,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
             <div style="margin-top: 20px; font-size: 0.85rem; text-align:left; background:#f8fafc; padding:10px; border-radius:8px; border:1px dashed #cbd5e1;">
                 <strong>Akun Demo (Pass: 123456):</strong><br>
-                🎓 Mhs: <code>mhs01</code><br>
-                👨‍🏫 Dosen: <code>dosen01</code><br>
-                👪 Ortu: <code>ortu01</code><br>
+                🎓 Mhs: <code>mhs01 - mhs21</code><br>
+                👨‍🏫 Dosen: <code>dosen01 - dosen06</code><br>
+                👪 Ortu: <code>ortu01 - ortu21</code><br>
                 🏫 Admin: <code>admin_ti</code>
             </div>
         </div>
