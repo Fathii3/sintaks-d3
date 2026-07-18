@@ -22,11 +22,9 @@ function getHariIndo($dayInggris) {
 }
 $hari_ini = getHariIndo(date('l'));
 
-// ==========================================
 // BAGIAN 1: LOGIKA BACKEND (PHP)
-// ==========================================
 
-// 1. TAMBAH MATERI
+//TAMBAH MATERI
 if (isset($_POST['add_materi'])) {
     $judul = mysqli_real_escape_string($conn, $_POST['judul']); 
     $desc = mysqli_real_escape_string($conn, $_POST['desc']); 
@@ -40,7 +38,7 @@ if (isset($_GET['del_materi'])) {
     header("Location: ?page=materi");
 }
 
-// 2. KELOLA TUGAS
+// KELOLA TUGAS
 if (isset($_POST['add_tugas'])) {
     $judul = mysqli_real_escape_string($conn, $_POST['judul']);
     $desc  = mysqli_real_escape_string($conn, $_POST['deskripsi']);
@@ -57,7 +55,7 @@ if (isset($_GET['del_tugas'])) {
     header("Location: ?page=tugas");
 }
 
-// 3. UPDATE NILAI
+// UPDATE NILAI
 if (isset($_POST['bulk_update_nilai'])) {
     $mk_id = $_POST['mk_id'];
     $data_tugas = $_POST['tugas']; 
