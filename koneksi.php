@@ -12,10 +12,6 @@ if (!$conn) {
     die("<h3>Koneksi Gagal: " . mysqli_connect_error() . "</h3>");
 }
 
-/**
- * Fungsi Helper untuk mengambil data user
- * Menghindari duplikasi kode di setiap dashboard
- */
 function get_user_data($conn, $user_id, $role) {
     $data = null;
     
